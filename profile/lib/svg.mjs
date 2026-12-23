@@ -7,15 +7,15 @@ export const CYCLE = 12; // seconds: build, hold, clear
 
 export const THEMES = {
   light: {
-    card: "#FBF3EC", border: "#EAD3CC", text: "#1E0B0C", sub: "#7A5E5A",
-    sq: ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+    card: "#F2F9FC", border: "#CFE6F0", text: "#0B1A22", sub: "#56737F",
+    sq: ["#E0EFF6", "#BAE0F2", "#7CC4E8", "#2A9FD6", "#0F6E9E"],
     // Photo shades, indexed from the brightest pixel to the darkest.
-    photo: ["#F6BDB6", "#F29F96", "#EC7A71", "#E1141A", "#BC0F15", "#9A0B10", "#64060A"],
+    photo: ["#B5DEF2", "#93CFEC", "#6CBBE3", "#2A9FD6", "#1785BC", "#0F6E9E", "#0A4A6C"],
   },
   dark: {
-    card: "#140A0B", border: "#2E1A1C", text: "#FBF3EC", sub: "#A98F8B",
-    sq: ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
-    photo: ["#FFD3CF", "#FF9A9C", "#FF5A5E", "#E1141A", "#9A1218", "#6D0F14", "#470C10"],
+    card: "#0A1216", border: "#17303B", text: "#F2F9FC", sub: "#8AA9B6",
+    sq: ["#10222B", "#0C4460", "#12688F", "#2A9FD6", "#6CCBF5"],
+    photo: ["#D6F1FF", "#9EDCFA", "#6CCBF5", "#2A9FD6", "#12688F", "#0E5274", "#0B3A52"],
   },
 };
 
