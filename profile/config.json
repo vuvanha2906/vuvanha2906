@@ -1,0 +1,67 @@
+{
+  "username": "vuvanha2906",
+  "name": "VU VAN HA",
+  "role": "Agentic Software Engineer",
+  "location": "Hanoi, Vietnam",
+  "photo": "avatar.webp",
+  "includeOrgs": ["havv-workspaces"],
+  "about": [
+    { "message": "build: photo-to-3D mode for image-forge", "date": "now" },
+    { "message": "learn: Rust + WebAssembly in the browser", "date": "this week" },
+    { "message": "ship: medical-ai, chest X-ray scores in the browser", "date": "2026-12" },
+    { "message": "start: Fullstack & QA engineer at VHV", "date": "2026-06" }
+  ],
+  "stack": [
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Vite", "icon": "vite" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Go", "icon": "go" },
+    { "name": "Python", "icon": "python" },
+    { "name": "Rust", "icon": "rust" },
+    { "name": "WebAssembly", "icon": "webassembly" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Actions", "icon": "githubactions" },
+    { "name": "Playwright", "icon": "playwright" },
+    { "name": "Cloudflare", "icon": "cloudflare" },
+    { "name": "PyTorch", "icon": "pytorch" }
+  ],
+  "projects": [
+    {
+      "name": "image-forge",
+      "link": "https://github.com/havv-workspaces/image-forge",
+      "description": "Free, private image converter that runs entirely in your browser.",
+      "language": "Rust",
+      "tags": ["wasm", "react", "privacy"]
+    },
+    {
+      "name": "medical-ai",
+      "link": "https://github.com/havv-workspaces/react-medical-ai",
+      "description": "Chest X-ray scores and a cited chatbot in the browser, for research and learning only.",
+      "language": "TypeScript",
+      "tags": ["onnx", "rag", "cloudflare"]
+    },
+    {
+      "name": "agentdeck",
+      "link": "https://github.com/havv-workspaces/agentdeck",
+      "description": "VS Code extension showing Claude Code tokens, cost, sessions and context per repo.",
+      "language": "TypeScript",
+      "tags": ["vscode", "ai-agents"]
+    },
+    {
+      "name": "session-handoff",
+      "link": "https://github.com/havv-workspaces/session-handoff",
+      "description": "Claude Code plugin that saves a handoff before the context window fills up.",
+      "language": "TypeScript",
+      "tags": ["plugin", "ai-agents"]
+    }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/vuvanha2906", "icon": "github" },
+    { "label": "Portfolio", "url": "https://vuvanha-portfolio.vercel.app", "icon": "globe" },
+    { "label": "Email", "url": "mailto:vuvanha.dhkhtn@gmail.com", "icon": "mail" }
+  ]
+}
